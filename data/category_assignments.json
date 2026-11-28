@@ -561,6 +561,13 @@
     "desc_hash": "7129b8d1d56b",
     "needs_review": true
   },
+  "jub0t/Concat": {
+    "primary": "creative/video",
+    "secondary": [],
+    "source": "rule",
+    "desc_hash": "d22b21fab5b4",
+    "needs_review": true
+  },
   "kejilion/KPanel": {
     "primary": "ops/servers",
     "secondary": [],
@@ -1021,6 +1028,13 @@
     "source": "seed",
     "desc_hash": "26c3cd62ad47"
   },
+  "sol1560/Captae": {
+    "primary": "media/music",
+    "secondary": [],
+    "source": "rule",
+    "desc_hash": "dacee07dc01b",
+    "needs_review": true
+  },
   "soloface/project-gov-skill": {
     "primary": "skills/engineering",
     "secondary": [],
@@ -1132,13 +1146,6 @@
     "secondary": [],
     "source": "rule",
     "desc_hash": "03ce3308114d",
-    "needs_review": true
-  },
-  "vibe-motion/sound": {
-    "primary": "other",
-    "secondary": [],
-    "source": "rule",
-    "desc_hash": "7fb15bbf3daf",
     "needs_review": true
   },
   "Vincentwei1021/anything2explainer": {

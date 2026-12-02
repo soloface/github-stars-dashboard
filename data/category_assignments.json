@@ -182,7 +182,7 @@
     "primary": "gateway/catalog",
     "secondary": [],
     "source": "seed",
-    "desc_hash": "48c8bef8e01c"
+    "desc_hash": "9f65c12e316c"
   },
   "calesthio/OpenMontage": {
     "primary": "creative/video",
@@ -204,7 +204,7 @@
       "creative/design"
     ],
     "source": "manual",
-    "desc_hash": "f88dcb699379"
+    "desc_hash": "b4f7fd21b437"
   },
   "cheaper-inference/OmniRoute": {
     "primary": "gateway/relay",

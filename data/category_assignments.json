@@ -208,11 +208,9 @@
   },
   "cheaper-inference/OmniRoute": {
     "primary": "gateway/relay",
-    "secondary": [
-      "agents/ecosystem"
-    ],
+    "secondary": [],
     "source": "rule",
-    "desc_hash": "7ecbb26cf6ee",
+    "desc_hash": "f9bb6489a0a7",
     "needs_review": true
   },
   "chenyme/grok2api": {
@@ -565,7 +563,7 @@
     "primary": "creative/video",
     "secondary": [],
     "source": "rule",
-    "desc_hash": "40771aae67f9",
+    "desc_hash": "d22b21fab5b4",
     "needs_review": true
   },
   "kejilion/KPanel": {

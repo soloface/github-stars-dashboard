@@ -210,7 +210,7 @@
     "primary": "gateway/relay",
     "secondary": [],
     "source": "rule",
-    "desc_hash": "73672dcd8d21",
+    "desc_hash": "ea1305c5cfab",
     "needs_review": true
   },
   "chenyme/grok2api": {
@@ -294,13 +294,6 @@
     ],
     "source": "seed",
     "desc_hash": "1703231f98ac"
-  },
-  "debpalash/VoiceStudio": {
-    "primary": "creative/audio",
-    "secondary": [],
-    "source": "rule",
-    "desc_hash": "f5cb1ec90245",
-    "needs_review": true
   },
   "deepseek-ai/deepseek-harness": {
     "primary": "ai-coding/agents",
@@ -974,6 +967,13 @@
     "secondary": [],
     "source": "rule",
     "desc_hash": "6f964e81d2c1",
+    "needs_review": true
+  },
+  "RMvdesi/obsidian-prism": {
+    "primary": "skills/engineering",
+    "secondary": [],
+    "source": "rule",
+    "desc_hash": "9fd4f3c4c676",
     "needs_review": true
   },
   "router-for-me/CLIProxyAPI": {

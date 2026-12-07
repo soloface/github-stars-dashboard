@@ -721,7 +721,7 @@
     "primary": "agents/apps",
     "secondary": [],
     "source": "seed",
-    "desc_hash": "a4ff3afbfe61"
+    "desc_hash": "19faa7425af8"
   },
   "mursor1985/LIVE": {
     "primary": "media/live",
@@ -1001,6 +1001,13 @@
     "secondary": [],
     "source": "seed",
     "desc_hash": "895f6a68e953"
+  },
+  "Shouzhuo03/Shouzhuo-Video-Projects": {
+    "primary": "creative/video",
+    "secondary": [],
+    "source": "rule",
+    "desc_hash": "e1e4bede3038",
+    "needs_review": true
   },
   "simplifaisoul/osiris": {
     "primary": "knowledge/analysis",

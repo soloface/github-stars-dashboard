@@ -43,7 +43,7 @@
       "agents/frameworks"
     ],
     "source": "rule",
-    "desc_hash": "6a7bd52aa4ec",
+    "desc_hash": "a062ab4d29a9",
     "needs_review": true
   },
   "AITabby/codexsplit": {
@@ -294,6 +294,13 @@
     ],
     "source": "seed",
     "desc_hash": "1703231f98ac"
+  },
+  "debpalash/VoiceStudio": {
+    "primary": "creative/audio",
+    "secondary": [],
+    "source": "rule",
+    "desc_hash": "f5cb1ec90245",
+    "needs_review": true
   },
   "deepseek-ai/deepseek-harness": {
     "primary": "ai-coding/agents",

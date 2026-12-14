@@ -210,7 +210,7 @@
     "primary": "gateway/relay",
     "secondary": [],
     "source": "rule",
-    "desc_hash": "ea1305c5cfab",
+    "desc_hash": "38b6fcd2521e",
     "needs_review": true
   },
   "chenyme/grok2api": {
@@ -882,7 +882,7 @@
     "primary": "creative/video",
     "secondary": [],
     "source": "rule",
-    "desc_hash": "a81d076f7f17",
+    "desc_hash": "1a75db5cc563",
     "needs_review": true
   },
   "ossrs/srs": {

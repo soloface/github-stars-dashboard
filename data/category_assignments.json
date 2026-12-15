@@ -210,7 +210,7 @@
     "primary": "gateway/relay",
     "secondary": [],
     "source": "rule",
-    "desc_hash": "38b6fcd2521e",
+    "desc_hash": "231390abad2a",
     "needs_review": true
   },
   "chenyme/grok2api": {
@@ -583,6 +583,13 @@
     "secondary": [],
     "source": "rule",
     "desc_hash": "b07c9878679f",
+    "needs_review": true
+  },
+  "KnowifyLab/Understand-Anything": {
+    "primary": "other",
+    "secondary": [],
+    "source": "rule",
+    "desc_hash": "0c708b483397",
     "needs_review": true
   },
   "KunAgent/Kun": {
@@ -1126,6 +1133,13 @@
     "secondary": [],
     "source": "seed",
     "desc_hash": "e6516d60cdb0"
+  },
+  "twobirdsfly/Hentai-Park": {
+    "primary": "other",
+    "secondary": [],
+    "source": "rule",
+    "desc_hash": "488764adcdb7",
+    "needs_review": true
   },
   "unclecode/crawl4ai": {
     "primary": "other",

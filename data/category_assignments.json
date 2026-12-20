@@ -210,7 +210,7 @@
     "primary": "gateway/relay",
     "secondary": [],
     "source": "rule",
-    "desc_hash": "b7dcb1827f29",
+    "desc_hash": "0ce42a5b5e6f",
     "needs_review": true
   },
   "chenyme/grok2api": {

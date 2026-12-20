@@ -683,7 +683,7 @@
     "primary": "skills/content",
     "secondary": [],
     "source": "manual",
-    "desc_hash": "4497f7f27701"
+    "desc_hash": "ed9e9bdfca8b"
   },
   "michaelpersonal/foresight-zh": {
     "primary": "other",
@@ -987,7 +987,7 @@
     "primary": "skills/engineering",
     "secondary": [],
     "source": "rule",
-    "desc_hash": "9fd4f3c4c676",
+    "desc_hash": "13c640680f6a",
     "needs_review": true
   },
   "router-for-me/CLIProxyAPI": {

@@ -210,7 +210,7 @@
     "primary": "gateway/relay",
     "secondary": [],
     "source": "rule",
-    "desc_hash": "0ce42a5b5e6f",
+    "desc_hash": "d2712bb5a25b",
     "needs_review": true
   },
   "chenyme/grok2api": {
@@ -683,7 +683,7 @@
     "primary": "skills/content",
     "secondary": [],
     "source": "manual",
-    "desc_hash": "ed9e9bdfca8b"
+    "desc_hash": "0adddc892642"
   },
   "michaelpersonal/foresight-zh": {
     "primary": "other",

@@ -122,7 +122,7 @@
     "primary": "frontend/components",
     "secondary": [],
     "source": "seed",
-    "desc_hash": "6e0f0a59359e"
+    "desc_hash": "035bc77270de"
   },
   "appsail/Gemini-in-Chrome": {
     "primary": "other",
@@ -683,7 +683,7 @@
     "primary": "skills/content",
     "secondary": [],
     "source": "manual",
-    "desc_hash": "7b95c382e777"
+    "desc_hash": "1cac64bd5396"
   },
   "michaelpersonal/foresight-zh": {
     "primary": "other",
@@ -952,6 +952,13 @@
     ],
     "source": "seed",
     "desc_hash": "d8afe2183f71"
+  },
+  "PycKamil/skyfall": {
+    "primary": "other",
+    "secondary": [],
+    "source": "rule",
+    "desc_hash": "7372e1f3fd34",
+    "needs_review": true
   },
   "QingYunA/answer-me-with-html": {
     "primary": "skills/content",
@@ -1317,6 +1324,13 @@
     "secondary": [],
     "source": "rule",
     "desc_hash": "c6bd6f5ee8ff",
+    "needs_review": true
+  },
+  "yushu-ing/MacOverseas": {
+    "primary": "other",
+    "secondary": [],
+    "source": "rule",
+    "desc_hash": "607646f4af31",
     "needs_review": true
   },
   "zhuyansen/awesome-claude-video-skills": {

@@ -1127,7 +1127,7 @@
     "primary": "agents/ecosystem",
     "secondary": [],
     "source": "rule",
-    "desc_hash": "08909ddfe0e2",
+    "desc_hash": "fed457ea91e8",
     "needs_review": true
   },
   "tinyhumansai/openhuman": {

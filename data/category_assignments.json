@@ -873,6 +873,13 @@
     "source": "seed",
     "desc_hash": "65f2d5aa3e67"
   },
+  "OpenCut-app/editor": {
+    "primary": "other",
+    "secondary": [],
+    "source": "rule",
+    "desc_hash": "b4f7c63a7f6f",
+    "needs_review": true
+  },
   "OpenCut-app/OpenCut": {
     "primary": "creative/video",
     "secondary": [],
@@ -1078,7 +1085,7 @@
     "primary": "other",
     "secondary": [],
     "source": "rule",
-    "desc_hash": "e3b0c44298fc",
+    "desc_hash": "f0e7cb23e5e5",
     "needs_review": true
   },
   "stablyai/orca": {

@@ -886,6 +886,15 @@
     "source": "seed",
     "desc_hash": "b4f7c63a7f6f"
   },
+  "openfilm/openfilm": {
+    "primary": "creative/video",
+    "secondary": [
+      "ai-coding/agents"
+    ],
+    "source": "rule",
+    "desc_hash": "14d3f2099f10",
+    "needs_review": true
+  },
   "openimsdk/open-im-server": {
     "primary": "agents/ecosystem",
     "secondary": [],
